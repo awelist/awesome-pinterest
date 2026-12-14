@@ -32,6 +32,7 @@
 - [Canva](https://www.canva.com/pinterest-pins/) — Design high-quality Pinterest pins and graphics.
 - [Buffer](https://buffer.com/pinterest/) — Social media scheduling, including Pinterest support.
 - [Later](https://later.com/pinterest-scheduler/) — Visual Pinterest scheduler with analytics.
+- [BulkPublish](https://www.bulkpublish.com) — Social media scheduler that publishes Pins alongside 14 other networks, with analytics.
 
 ## SEO & Analytics
 
