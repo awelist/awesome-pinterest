@@ -32,6 +32,7 @@
 - [Canva](https://www.canva.com/pinterest-pins/) — Design high-quality Pinterest pins and graphics.
 - [Buffer](https://buffer.com/pinterest/) — Social media scheduling, including Pinterest support.
 - [Later](https://later.com/pinterest-scheduler/) — Visual Pinterest scheduler with analytics.
+- [URL2Pin](https://url2pin.com/) — Turn product and blog links into ready Pinterest pins with titles and descriptions, then schedule them.
 
 ## SEO & Analytics
 
